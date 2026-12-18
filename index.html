@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de itens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="caixa">
+        <h1>Lista de itens</h1>
+
+        <form id="formItem">
+            <label for="campoItem">Novo item:</label><br>
+            <input type="text" id="campoItem" autocomplete="off">
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <p id="mensagem" role="status"></p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nº</th>
+                    <th>Item</th>
+                    <th>Opções</th>
+                </tr>
+            </thead>
+            <tbody id="corpoTabela"></tbody>
+        </table>
+
+        <button type="button" id="botaoPrimeiro">Remover o primeiro</button>
+        <button type="button" id="botaoUltimo">Remover o último</button>
+    </div>
+
+    <script src="crud.js"></script>
+</body>
+</html>
